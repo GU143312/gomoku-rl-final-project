@@ -1,0 +1,34 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE/project files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated training state and local artifacts
+checkpoint*.pth
+checkpoint_*.pth
+replay_buffer*.pkl
+*.log
+*.tmp
+
+# Submitted archive copies should not be committed again
+*.zip
+*.rar
